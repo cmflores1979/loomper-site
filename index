@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loomper — Cofounders</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;color:#111;margin:0;line-height:1.5}
+    header{background:#0b3b5b;color:#fff;padding:48px 16px}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    h1{margin:0 0 12px;font-size:28px}
+    p.lead{margin:0 0 18px;font-size:18px}
+    .cta{display:inline-block;background:#f1c40f;color:#000;padding:12px 18px;text-decoration:none;border-radius:6px;font-weight:600}
+    section{padding:28px 0;border-bottom:1px solid #eee}
+    .grid{display:flex;gap:18px;flex-wrap:wrap}
+    .card{flex:1;min-width:240px;background:#fafafa;padding:18px;border-radius:8px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+    form input, form select, form textarea{width:100%;padding:10px;margin:8px 0;border:1px solid #ddd;border-radius:6px}
+    form button{background:#0b3b5b;color:#fff;border:none;padding:12px 16px;border-radius:6px;cursor:pointer}
+    footer{padding:16px;text-align:center;font-size:13px;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>O futuro da logística automotiva começa pelos pioneiros.</h1>
+      <p class="lead">O Loomper conecta motoristas cegonheiros aos melhores chapas locais — navegação segura, apoio profissional e previsibilidade. Entre para o grupo de Co-Founders que vai transformar o Brasil.</p>
+      <a class="cta" href="#form">QUERO SER CO-FOUNDER</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>O Problema Real</h2>
+      <p>O Brasil movimenta 18 milhões de veículos por ano. Caminhões-cegonha têm 23 metros e quase 5 metros de altura — não existe Waze para esse modal. Chapas vivem sem previsibilidade, motoristas enfrentam riscos e transportadoras operam sem padronização. O Loomper nasce para transformar esse caos em eficiência.</p>
+    </section>
+
+    <section>
+      <h2>O que é o Loomper</h2>
+      <p>O Loomper é um ecossistema digital que conecta motoristas cegonheiros aos melhores chapas locais, garantindo rotas seguras, apoio padronizado e pagamento automático. Simples, rápido e seguro.</p>
+      <div class="grid">
+        <div class="card"><strong>Para Motoristas</strong><p>Guia confiável, rota segura, apoio na carga e descarga, pagamento fácil.</p></div>
+        <div class="card"><strong>Para Chapas</strong><p>Renda previsível, reputação, recorrência de serviços e benefícios.</p></div>
+        <div class="card"><strong>Para Transportadoras</strong><p>Padronização, controle, relatórios e redução de custos operacionais.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Como Funciona</h2>
+      <ol>
+        <li>Motorista abre o app.</li>
+        <li>Solicita guia/ajudante.</li>
+        <li>Plataforma encontra os melhores chapas disponíveis.</li>
+        <li>Chapa aceita o serviço.</li>
+        <li>Encontro no local e horário agendados.</li>
+        <li>Serviço é realizado com rapidez e segurança.</li>
+        <li>Pagamento automático + avaliação.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Por que ser Co-Founder?</h2>
+      <p>Antes do lançamento oficial, abrimos vagas limitadas para os primeiros usuários que vão testar o Loomper, ajudar a moldar a plataforma e receber vantagens exclusivas.</p>
+      <div class="grid">
+        <div class="card"><strong>Acesso antecipado</strong><p>Versão beta exclusiva</p></div>
+        <div class="card"><strong>Plano Ouro</strong><p>Gratuito por 12 meses</p></div>
+        <div class="card"><strong>Selo Co-Founder</strong><p>Visibilidade e prioridade nas chamadas</p></div>
+      </div>
+      <p style="margin-top:12px">Apenas 300 vagas. Após isso, não haverá novos Co-Founders.</p>
+      <a class="cta" href="#form">QUERO SER UM DOS 300</a>
+    </section>
+
+    <section>
+      <h2>Cadastro Co-Founder</h2>
+      <form id="form" action="https://formspree.io/f/SEU_ID_AQUI" method="POST">
+        <input type="text" name="nome" placeholder="Nome completo" required />
+        <input type="tel" name="whatsapp" placeholder="WhatsApp" required />
+        <input type="email" name="email" placeholder="E-mail" required />
+        <input type="text" name="cidade" placeholder="Cidade / Estado" />
+        <select name="perfil" required>
+          <option value="">Você é:</option>
+          <option value="motorista">Motorista</option>
+          <option value="chapa">Chapa / Ajudante</option>
+          <option value="transportadora">Transportadora</option>
+          <option value="outro">Outro</option>
+        </select>
+        <input type="text" name="volume" placeholder="Quantas cargas / serviços faz por mês?" />
+        <textarea name="expectativa" placeholder="O que espera do Loomper? (opcional)"></textarea>
+        <button type="submit">QUERO FAZER PARTE</button>
+      </form>
+      <p style="font-size:13px;color:#666;margin-top:10px">Ao enviar, você aceita receber comunicações sobre o programa Co-Founders.</p>
+    </section>
+
+    <section>
+      <h2>Rodapé resumido</h2>
+      <p>O Loomper está em fase de desenvolvimento e será liberado para testes em breve. Para contato: contato@loomper.com.br</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; Loomper. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
